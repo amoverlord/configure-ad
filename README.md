@@ -21,7 +21,7 @@ These computers will be used later on another project.<br />
 <h2>Operating Systems Used </h2>
 
 - Windows Server 2022
-- Windows 10 (21H2)
+- Windows 11 Pro
 
 <h2>High-Level Deployment and Configuration Steps</h2>
 
@@ -52,14 +52,18 @@ An Admin account was created on DC-1 for connecting with Remote Desktop.
 </p>
 
 <p>
-
+I tested both computers via Remote Desktop and ran ipconfig /all to ensure proper setup. Confirmed both and moved on to the next step of checking the connection between the two. 
 </p>
 <br />
 
 <p>
-<img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<img width="752" height="737" alt="pingSucess" src="https://github.com/user-attachments/assets/c211cc16-7a4c-4c77-a6a0-08f52c5cde8e" />
 </p>
 <p>
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+On Client-1 via PowerShell, I ran ping pointing to DC-1's private IP. At first, the ping returned blocked and after a bit of research learned that a rule with Windows Defender Firewall maybe the roadblock. I accessed Windows Defender on DC-1  and enabled the rule named File and Printer Sharing (Echo Request) and scoped it to just the subnet without turning the whole firewall off. 
+  <br />
+  <br />
+Re-ran ping on Client-1 and had success.
 </p>
 <br />
+<p>I went back into Azure, opened Client-1's network interface, and saved the custom DNS server to DC-1's private IPv4 address. </p>
