@@ -39,16 +39,20 @@ These computers will be used later on another project.<br />
 </p>
 <p>
 Built the network within Azure by creating a Resource Group named AD-Lab-RG. Then set up the virtual network named AD-Lab-Vnet and created a new subnet named AD-Lab-Subnet. When creating DC-1, I used Windows Server 2022 Datacenter with 2 vCPUs / 4 GB RAM and placed it in the Resource group. DC-1's primary private IP was adjusted from Dynamic to Static to ensure the address couldn't shift and accidentally lose track of Client-1. <br />
-Client-1 was created next using Windows 11 pro and placed within the same Resource group. <br /> 
-An Admin account was created on DC-1 for connecting with Remote Desktop 
+Client-1 was created next using Windows 11 Pro and placed within the same Resource group. 
+  <br /> 
+  <br />
+An Admin account was created on DC-1 for connecting with Remote Desktop.
 </p>
 <br />
 
 <p>
-<img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<img width="1037" height="1032" alt="image" src="https://github.com/user-attachments/assets/5257dc39-68b7-487d-81a5-316acb0e203b" />
+<img width="1295" height="987" alt="image" src="https://github.com/user-attachments/assets/e2dcb1ee-a8fc-431f-9dd3-9c16dea656a1" />
 </p>
+
 <p>
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+
 </p>
 <br />
 
