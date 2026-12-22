@@ -30,6 +30,8 @@ These computers will be used later on another project.<br />
 - Client-1's DNS setting points to DC-1's private IP
 - Able to Remote Desktop both machines
 - Client-1 can reach DC-1 over the private network
+- Install Active Directory DS role and promote DC-1
+- 
 
 <h2>Deployment and Configuration Steps</h2>
 
@@ -67,3 +69,12 @@ Re-ran ping on Client-1 and had success.
 </p>
 <br />
 <p>I went back into Azure, opened Client-1's network interface, and saved the custom DNS server to DC-1's private IPv4 address. </p>
+<br />
+
+<p>
+  <img width="1102" height="337" alt="dc1ADInstalled" src="https://github.com/user-attachments/assets/3b24e58d-3005-4192-a486-6aa578d41956" />
+
+</p>
+
+
+
