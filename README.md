@@ -23,13 +23,13 @@ These computers will be used later on another project.<br />
 - Windows Server 2022
 - Windows 11 Pro
 
-<h2>High-Level Deployment and Configuration Steps</h2>
+<h2>What I Did</h2>
 
-- DC-1 and Client-1 are in the same VNet and subnet
+- Created a server (DC-1) and employee computer (Client-1) within the same Resource Group.
 - Client-1's DNS setting points to DC-1's private IP
-- Able to Remote Desktop both machines
+- Able to Remote Desktop to both machines for testing purposes.
 - Client-1 can reach DC-1 over the private network
-- Install Active Directory DS role and promote DC-1
+- Install Active Directory DS role and promote DC-1 as the host server.
 - DNS and Joining Client-1 to the Domain
 
 
