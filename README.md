@@ -104,7 +104,11 @@ In ADUC, I created the Organizational Unit labeled "_CLIENTS" and joined Client-
 </p>
 
 <p>
-  
+  <img width="1460" height="602" alt="client1WhoTestReturn" src="https://github.com/user-attachments/assets/521116b1-966c-4653-8807-443243045999" />
+In PowerShell, nltest and Test-ComputerSecureChannel both succeed.
 </p>
+<br />
+
+
 
 
