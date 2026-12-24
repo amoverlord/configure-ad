@@ -26,12 +26,12 @@ These computers will be used later on another project.<br />
 <h2>High-Level Deployment and Configuration Steps</h2>
 
 - DC-1 and Client-1 are in the same VNet and subnet
-- DC-1 has a static private IP
 - Client-1's DNS setting points to DC-1's private IP
 - Able to Remote Desktop both machines
 - Client-1 can reach DC-1 over the private network
 - Install Active Directory DS role and promote DC-1
-- 
+- DNS and Joining Client-1 to the Domain
+
 
 <h2>Deployment and Configuration Steps</h2>
 
@@ -90,6 +90,21 @@ Re-ran ping on Client-1 and had success.
 <p>
   <img width="1157" height="1001" alt="dc1Whoami" src="https://github.com/user-attachments/assets/87f55402-ea1d-45d4-9740-3f31664917a8" />
   After running Powershell, output for whoami returns as follows. While nslookup finds the domain and the LDAP SRV record. 
+</p>
+<br />
+
+<p>
+  <img width="1417" height="772" alt="client1IpConfig" src="https://github.com/user-attachments/assets/52f31094-fd38-4108-8b6d-2ea00dd55f87" />
+Client-1 uses DC-1 for DNS. Next, Client-1 joined the domain and can sign in with a domain account (administrator). 
+</p>
+
+<p>
+  <img width="997" height="697" alt="client1ClientFolder" src="https://github.com/user-attachments/assets/f2af007f-a97f-4619-9c2b-28831d4fcdaf" />
+In ADUC, I created the Organizational Unit labeled "_CLIENTS" and joined Client-1 to it. 
+</p>
+
+<p>
+  
 </p>
 
 
