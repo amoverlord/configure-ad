@@ -75,7 +75,7 @@ Re-ran ping on Client-1 and had success.
   <img width="1102" height="337" alt="dc1ADInstalled" src="https://github.com/user-attachments/assets/3b24e58d-3005-4192-a486-6aa578d41956" />
 
 </p>
-<p>Server Manager showing AD DS installed</p>
+<p>Server Manager showing AD DS installed on DC-1.</p>
 <br />
 
 <p>
