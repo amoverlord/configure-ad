@@ -75,6 +75,21 @@ Re-ran ping on Client-1 and had success.
   <img width="1102" height="337" alt="dc1ADInstalled" src="https://github.com/user-attachments/assets/3b24e58d-3005-4192-a486-6aa578d41956" />
 
 </p>
+<p>Server Manager showing AD DS installed</p>
+<br />
 
+<p>
+  <img width="932" height="656" alt="dc1DomainController" src="https://github.com/user-attachments/assets/8ad0af2a-f359-4191-ba6e-c103e24d1cde" />
+<img width="942" height="670" alt="dnsZone" src="https://github.com/user-attachments/assets/b7cb7576-6f5e-495d-8d4a-5ccdbaf121be" />
+
+</p>
+<p>DC-1 is promoted as the first domain controller in the forest. The AD-integrated DNS zone exists. A domain account context was created as (ADLAB\Administrator), and is able to sign in. ADUC, DNS Manager, and Group Policy Management all open successfully.
+</p>
+<br />
+
+<p>
+  <img width="1157" height="1001" alt="dc1Whoami" src="https://github.com/user-attachments/assets/87f55402-ea1d-45d4-9740-3f31664917a8" />
+  After running Powershell, output for whoami returns as follows. While nslookup finds the domain and the LDAP SRV record. 
+</p>
 
 
